@@ -7,128 +7,131 @@
 <meta name="color-scheme" content="light">
 <title>ゼオスキン セラピューティック｜経過写真</title>
 <style>
-:root{--ink:#263830;--dim:#51645a;--accent:#146052;--paper:#f6f7f1;--card:#fff;--line:#dce5db;--sage:#e7f2ea}
+:root{--ink:#20372e;--muted:#52655b;--accent:#175f4e;--line:#dce6de;--paper:#f6f8f3;--selected:#dcefe3}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Hiragino Sans",Meiryo,sans-serif}
-main{max-width:920px;margin:auto;padding:32px 20px 54px}
-h1,h2,p{margin:0}
-h1{font-size:clamp(1.8rem,5vw,3.25rem);line-height:1.24;letter-spacing:-.03em}
-h2{font-size:clamp(1.17rem,3.4vw,1.65rem);line-height:1.5}
-header{padding:14px 0 24px}
-.kicker{color:var(--accent);font-weight:750;font-size:.9rem;letter-spacing:.06em;margin-bottom:.65rem}
-.intro{max-width:54ch;margin-top:.9rem;color:var(--dim)}
-.now{background:var(--sage);border:1px solid #cbded1;border-radius:19px;padding:20px;margin:0 0 22px}
-.now strong{font-size:1.32rem;display:block;margin-bottom:3px}
-a{color:var(--accent);text-underline-offset:.16em}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 25px}
-nav a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 12px;text-decoration:none;font-size:.9rem}
-nav a[aria-current]{background:var(--accent);color:#fff;border-color:var(--accent)}
-article{background:var(--card);border:1px solid var(--line);border-radius:17px;margin:0 0 16px;padding:19px;scroll-margin-top:12px}
-article.current{border-color:var(--accent);box-shadow:0 0 0 2px #14605222}
-.dates{color:var(--accent);font-weight:750;font-size:.92rem;font-variant-numeric:tabular-nums}
-.lead{margin-top:7px;margin-bottom:13px}
-.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
-.cases li{padding:12px 14px;background:var(--paper);border-radius:11px;font-size:.93rem}
-.cases strong{display:block;margin-bottom:3px;font-size:.88rem}
-.cases a{display:inline-block;margin-top:6px;font-size:.86rem}
-aside,footer{color:var(--dim);font-size:.92rem;margin-top:18px}
-aside{background:#fff5e9;border-radius:13px;padding:13px 15px;color:#593a20}
-footer p+p{margin-top:9px}
-@media(max-width:570px){main{padding:20px 14px 36px}.cases{grid-template-columns:1fr}article{padding:15px}header{padding-top:9px}}
-@media print{body{background:#fff}nav{display:none}main{padding:0}article{break-inside:avoid}}
-
-.now label{font-weight:700;margin-right:10px}
-.now input{max-width:100%;font:inherit;padding:4px 10px;border:1px solid #8a9f91;border-radius:8px;background:#fff;color:#263830;margin-bottom:7px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,228px),1fr));gap:12px;margin:0 0 15px}
-figure{margin:0;background:#f2f5ef;border-radius:12px;overflow:hidden}
-.photo{display:block;background:#e5ebe2}
-.photo img{display:block;width:100%;height:clamp(180px,27vw,275px);object-fit:contain;color:#263830}
-figcaption{font-size:.86rem;line-height:1.55;padding:10px 12px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,-apple-system,"Hiragino Sans",Meiryo,sans-serif}
+main{max-width:790px;margin:auto;padding:24px 18px 44px}
+h1,h2,p,figure,ol{margin:0}
+h1{font-size:clamp(1.42rem,5vw,2.45rem);line-height:1.24;letter-spacing:-.03em}
+a{color:var(--accent);text-underline-offset:.18em}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.settings{display:flex;flex-wrap:wrap;align-items:center;gap:7px 9px;margin:13px 0 15px;font-size:.83rem}
+.settings label{font-weight:650}
+.settings input{max-width:145px;color:inherit;background:#fff;border:1px solid #a9bdb1;border-radius:7px;padding:5px 7px;font:inherit}
+#today{font-variant-numeric:tabular-nums}
+#today:empty,.calendar:empty{display:none}
+#today-link{font-weight:700}
+nav{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+nav ol{list-style:none;padding:0}
+nav li+li{border-top:1px solid var(--line)}
+nav a{display:grid;grid-template-columns:7.2rem minmax(0,1fr) auto;align-items:center;gap:8px;min-height:44px;padding:5px 10px;color:inherit;text-decoration:none}
+nav a:hover{background:#f0f6f0}
+nav a[aria-current]{background:var(--selected);box-shadow:inset 3px 0 var(--accent)}
+nav a[aria-current] .range{color:var(--accent)}
+.range{display:block;font-size:.9rem;font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums}
+.calendar{display:block;font-size:.75rem;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.caption{font-size:.9rem;font-weight:650}
+.arrow{font-size:.88rem;color:var(--accent)}
+.timeline{margin:22px 0 0 5px;padding-left:15px;border-left:2px solid #c9d9cf}
+article{position:relative;padding:0 0 18px;scroll-margin-top:12px}
+article+article{padding-top:17px;border-top:1px solid var(--line)}
+article::before{content:"";position:absolute;left:-21px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--paper)}
+article+article::before{top:25px}
+.stage{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 9px;margin:0 0 4px}
+.stage .range{color:var(--accent)}
+.stage .calendar{font-size:.8rem}
+.stage .here{display:none;font-size:.72rem;color:var(--accent);font-weight:750;background:var(--selected);border-radius:4px;padding:1px 5px}
+.current .stage .here{display:inline}
+h2{font-size:clamp(1rem,3vw,1.24rem);line-height:1.4;margin-bottom:8px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:7px}
+figure{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.photo{display:block;background:#eaf0e9}
+.photo img{display:block;width:100%;height:clamp(97px,21vw,195px);object-fit:contain;font-size:.75rem}
+figcaption{padding:5px 7px;font-size:.72rem;line-height:1.4;color:var(--muted)}
+figcaption br{display:none}
+figcaption a{display:inline-block;margin-left:5px}
+details{margin-top:5px;font-size:.78rem;color:var(--muted)}
+summary{cursor:pointer;width:max-content}
+details ul{padding-left:18px;margin:5px 0}
+footer{font-size:.78rem;color:var(--muted)}
+footer p+p{margin-top:4px}
+@media(max-width:520px){main{padding:18px 12px 28px}nav a{grid-template-columns:5.6rem minmax(0,1fr) auto;gap:6px}.caption{font-size:.82rem}.gallery{grid-template-columns:repeat(auto-fit,minmax(min(100%,97px),1fr))}figcaption{font-size:.67rem}.timeline{padding-left:11px}article::before{left:-17px}}
 </style>
 </head>
 <body>
 <main>
 <header>
-<p class="kicker">ゼオスキンヘルス</p>
-<h1>ゼオスキン<br>セラピューティックの経過</h1>
-<p class="intro">5人の体験談と写真で、皮むけ・赤みや肌の見え方を時期ごとに比較。写真をタップすると拡大します。</p>
-</header>
-<div class="now">
+<h1>ゼオスキンの経過写真</h1>
+<div class="settings">
 <label for="start-date">開始日</label>
 <input id="start-date" type="date">
-<strong id="today">開始日を入れると日付を表示</strong>
-<p id="today-summary" aria-live="polite"></p>
-<a id="today-link" href="#day1">経過写真へ ↓</a>
+<strong id="today" aria-live="polite"></strong>
+<a id="today-link" href="#day1" hidden>今の写真へ ↓</a>
 </div>
-<nav aria-label="時期から探す">
-<a href="#day1">1〜7日目</a>
-<a href="#day8">8〜14日目</a>
-<a href="#day15">15〜28日目</a>
-<a href="#day29">29〜42日目</a>
-<a href="#day43">43〜63日目</a>
-<a href="#day64">64〜91日目</a>
-<a href="#day92">92〜126日目</a>
+</header>
+<nav aria-label="経過の早見">
+<ol>
+<li><a href="#day1"><span><span class="range">1〜7日目</span><span class="calendar"></span></span><span class="caption">乾燥・口まわりの皮むけ</span><span class="arrow" aria-hidden="true">↓</span></a></li>
+<li><a href="#day8"><span><span class="range">8〜14日目</span><span class="calendar"></span></span><span class="caption">皮むけ・赤みが目立つ例</span><span class="arrow" aria-hidden="true">↓</span></a></li>
+<li><a href="#day15"><span><span class="range">15〜28日目</span><span class="calendar"></span></span><span class="caption">まだ皮むけ・赤みが続く例</span><span class="arrow" aria-hidden="true">↓</span></a></li>
+<li><a href="#day29"><span><span class="range">29〜42日目</span><span class="calendar"></span></span><span class="caption">キメに変化。赤みが残る例も</span><span class="arrow" aria-hidden="true">↓</span></a></li>
+<li><a href="#day43"><span><span class="range">43〜63日目</span><span class="calendar"></span></span><span class="caption">皮むけが減る人も、続く人も</span><span class="arrow" aria-hidden="true">↓</span></a></li>
+<li><a href="#day64"><span><span class="range">64〜91日目</span><span class="calendar"></span></span><span class="caption">シミ・キメの変化が見えた例</span><span class="arrow" aria-hidden="true">↓</span></a></li>
+<li><a href="#day92"><span><span class="range">92〜126日目</span><span class="calendar"></span></span><span class="caption">維持期に皮むけが減った例</span><span class="arrow" aria-hidden="true">↓</span></a></li>
+</ol>
 </nav>
+<div class="timeline">
 <article id="day1" data-from="1" data-to="7">
-<p class="dates">1〜7日目</p>
-<h2>皮むけが始まる人も</h2>
-<p class="lead">乾燥や赤みが先に出て、数日後に口まわりがむけ始めた例。</p>
-<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://rolecy.com/upload/tenant_1/bf7db4a93961cb39eb63721f6fc1bef1.jpeg" target="_blank" rel="noopener noreferrer" aria-label="ロレシー・3日目の写真を拡大"><img src="https://rolecy.com/upload/tenant_1/bf7db4a93961cb39eb63721f6fc1bef1.jpeg" alt="ロレシー・3日目の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ロレシー・3日目<br><a href="https://rolecy.com/column_detail?actual_object_id=765" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure></div>
-<ul class="cases"><li><strong>ロレシー美容クリニック・上川さん</strong><p>2日目に赤みが出て、3日目には口まわりが少しむけた。4日目は顔全体の乾燥とかゆみが強かった。</p><a href="https://rolecy.com/column_detail?actual_object_id=765" target="_blank" rel="noopener noreferrer">経過写真・原文（1〜5日目）<span aria-hidden="true"> ↗</span></a></li><li><strong>ぽめらさん（note）</strong><p>3日目に赤みが強くなり、5日目ごろに口まわりがむけ始めた。</p><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">経過写真・原文（1か月目）<span aria-hidden="true"> ↗</span></a></li></ul>
+<p class="stage"><span class="range">1〜7日目</span><span class="calendar"></span><span class="here">今ここ</span></p>
+<h2>乾燥・口まわりの皮むけ</h2>
+<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://rolecy.com/upload/tenant_1/bf7db4a93961cb39eb63721f6fc1bef1.jpeg" target="_blank" rel="noopener noreferrer" aria-label="ロレシー・3日目の写真を拡大"><img src="https://rolecy.com/upload/tenant_1/bf7db4a93961cb39eb63721f6fc1bef1.jpeg" alt="ロレシー・3日目の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ロレシー・3日目<br><a href="https://rolecy.com/column_detail?actual_object_id=765" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure></div>
+<details><summary>ほかの体験談</summary><ul><li><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">ぽめらさん（note）・1か月目 ↗</a></li></ul></details>
 </article>
 <article id="day8" data-from="8" data-to="14">
-<p class="dates">8〜14日目</p>
-<h2>口・目のまわりの皮むけが目立つことも</h2>
-<p class="lead">今の時期は、乾燥や皮むけ、ヒリつきがまだ目立つことがある。</p>
-<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://rolecy.com/upload/tenant_1/405926fac32cfcb8f6ae0dea85c3330e.jpeg" target="_blank" rel="noopener noreferrer" aria-label="ロレシー・6〜12日目の記録①の写真を拡大"><img src="https://rolecy.com/upload/tenant_1/405926fac32cfcb8f6ae0dea85c3330e.jpeg" alt="ロレシー・6〜12日目の記録①の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ロレシー・6〜12日目の記録①<br><a href="https://rolecy.com/column_detail?actual_object_id=771" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure><figure><a class="photo" href="https://rolecy.com/upload/tenant_1/2d630db13301581ab0ba92809dc36ced.jpeg" target="_blank" rel="noopener noreferrer" aria-label="ロレシー・6〜12日目の記録②の写真を拡大"><img src="https://rolecy.com/upload/tenant_1/2d630db13301581ab0ba92809dc36ced.jpeg" alt="ロレシー・6〜12日目の記録②の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ロレシー・6〜12日目の記録②<br><a href="https://rolecy.com/column_detail?actual_object_id=771" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0414-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・約2週間の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0414-1024x391.jpg" alt="しむら皮膚科・約2週間の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・約2週間<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure></div>
-<ul class="cases"><li><strong>ロレシー美容クリニック・上川さん</strong><p>11日目の夕方はとくに皮むけが目立った。6〜12日目も赤み、乾燥、かゆみが続いた。</p><a href="https://rolecy.com/column_detail?actual_object_id=771" target="_blank" rel="noopener noreferrer">経過写真・原文（6〜12日目）<span aria-hidden="true"> ↗</span></a></li><li><strong>しむら皮膚科クリニック・体験モニター</strong><p>約2週間で顔全体に赤み。目元・口元は皮がむけ、肌質の変化はまだあまり実感しなかった。</p><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">経過写真・原文（開始前〜3か月）<span aria-hidden="true"> ↗</span></a></li><li><strong>ぽめらさん（note）</strong><p>2週目は赤みが強く、皮むけやかゆみも増えた。9日目にクリニックで経過を診てもらった。</p><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">経過写真・原文（1か月目）<span aria-hidden="true"> ↗</span></a></li></ul>
+<p class="stage"><span class="range">8〜14日目</span><span class="calendar"></span><span class="here">今ここ</span></p>
+<h2>皮むけ・赤みが目立つ例</h2>
+<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://rolecy.com/upload/tenant_1/405926fac32cfcb8f6ae0dea85c3330e.jpeg" target="_blank" rel="noopener noreferrer" aria-label="ロレシー・6〜12日目の記録①の写真を拡大"><img src="https://rolecy.com/upload/tenant_1/405926fac32cfcb8f6ae0dea85c3330e.jpeg" alt="ロレシー・6〜12日目の記録①の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ロレシー・6〜12日目の記録①<br><a href="https://rolecy.com/column_detail?actual_object_id=771" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure><figure><a class="photo" href="https://rolecy.com/upload/tenant_1/2d630db13301581ab0ba92809dc36ced.jpeg" target="_blank" rel="noopener noreferrer" aria-label="ロレシー・6〜12日目の記録②の写真を拡大"><img src="https://rolecy.com/upload/tenant_1/2d630db13301581ab0ba92809dc36ced.jpeg" alt="ロレシー・6〜12日目の記録②の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ロレシー・6〜12日目の記録②<br><a href="https://rolecy.com/column_detail?actual_object_id=771" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0414-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・約2週間の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0414-1024x391.jpg" alt="しむら皮膚科・約2週間の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・約2週間<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure></div>
+<details><summary>ほかの体験談</summary><ul><li><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">ぽめらさん（note）・1か月目 ↗</a></li></ul></details>
 </article>
 <article id="day15" data-from="15" data-to="28">
-<p class="dates">15〜28日目</p>
-<h2>皮むけや赤みが続くことも</h2>
-<p class="lead">2〜3週で反応がピークだった例と、4週目も赤みや皮むけが続いた例がある。</p>
-<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://assets.st-note.com/production/uploads/images/225723949/picture_pc_857736821d83bf1bec85b23634fe941a.png?width=1200" target="_blank" rel="noopener noreferrer" aria-label="ぽめらさんの比較写真を拡大"><img src="https://assets.st-note.com/production/uploads/images/225723949/picture_pc_857736821d83bf1bec85b23634fe941a.png?width=1200" alt="ぽめらさんの開始時・18日目・30日目の比較写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ぽめらさん・開始時／18日目／30日目<br><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure></div>
-<ul class="cases"><li><strong>野本真由美クリニック銀座・相馬さん</strong><p>振り返ると、赤み・皮むけ・かゆみのピークは開始後2〜3週間だった。</p><a href="https://ginza-skinhealthcenter.com/cms/blog/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E7%B5%8C%E9%81%8E%E5%A0%B1%E5%91%8A/" target="_blank" rel="noopener noreferrer">原文（2か月時点の振り返り）<span aria-hidden="true"> ↗</span></a></li><li><strong>ぽめらさん（note）</strong><p>3週目にも強い赤みがあり、4週目に少し落ち着いた。約1か月の比較写真では一部のシミが薄く見えたが、赤みと皮むけは続いた。</p><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">経過写真・原文（1か月目）<span aria-hidden="true"> ↗</span></a></li></ul>
+<p class="stage"><span class="range">15〜28日目</span><span class="calendar"></span><span class="here">今ここ</span></p>
+<h2>まだ皮むけ・赤みが続く例</h2>
+<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://assets.st-note.com/production/uploads/images/225723949/picture_pc_857736821d83bf1bec85b23634fe941a.png?width=1200" target="_blank" rel="noopener noreferrer" aria-label="ぽめらさんの比較写真を拡大"><img src="https://assets.st-note.com/production/uploads/images/225723949/picture_pc_857736821d83bf1bec85b23634fe941a.png?width=1200" alt="ぽめらさんの開始時・18日目・30日目の比較写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ぽめらさん・開始時／18日目／30日目<br><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure></div>
+<details><summary>ほかの体験談</summary><ul><li><a href="https://ginza-skinhealthcenter.com/cms/blog/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E7%B5%8C%E9%81%8E%E5%A0%B1%E5%91%8A/" target="_blank" rel="noopener noreferrer">野本真由美クリニック銀座・相馬さん・2か月時点の振り返り ↗</a></li></ul></details>
 </article>
 <article id="day29" data-from="29" data-to="42">
-<p class="dates">29〜42日目</p>
-<h2>少し落ち着く人も、まだ赤みがある人も</h2>
-<p class="lead">同じ時期にキメの変化を感じた人も、赤みやヒリつきが残った人もいた。</p>
-<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0524-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・約1か月半の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0524-1024x391.jpg" alt="しむら皮膚科・約1か月半の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・約1か月半<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure></div>
-<ul class="cases"><li><strong>しむら皮膚科クリニック・体験モニター</strong><p>1か月を過ぎたころからキメの変化を実感。約1か月半でも赤みとヒリつきがあり、撮影画像では一部のシミが薄く見えた。</p><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">経過写真・原文（開始前〜3か月）<span aria-hidden="true"> ↗</span></a></li><li><strong>ぽめらさん（note）</strong><p>30日目を過ぎても赤みと皮むけが強く、ベースメイクで乾燥が目立ったと記録。</p><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">経過写真・原文（1か月目）<span aria-hidden="true"> ↗</span></a></li></ul>
+<p class="stage"><span class="range">29〜42日目</span><span class="calendar"></span><span class="here">今ここ</span></p>
+<h2>キメに変化。赤みが残る例も</h2>
+<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0524-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・約1か月半の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0524-1024x391.jpg" alt="しむら皮膚科・約1か月半の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・約1か月半<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure></div>
+<details><summary>ほかの体験談</summary><ul><li><a href="https://note.com/diet45kg/n/nd798a392ff9a" target="_blank" rel="noopener noreferrer">ぽめらさん（note）・1か月目 ↗</a></li></ul></details>
 </article>
 <article id="day43" data-from="43" data-to="63">
-<p class="dates">43〜63日目</p>
-<h2>軽い日が増えても、波がある</h2>
-<p class="lead">1か月半〜2か月ごろは、皮むけが落ち着く例と、まだ続く例の両方がある。</p>
-<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0601-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・約2か月の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0601-1024x391.jpg" alt="しむら皮膚科・約2か月の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・約2か月<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/side-effects-1024x471.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・口まわりの皮むけの写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/side-effects-1024x471.jpg" alt="しむら皮膚科・口まわりの皮むけの肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・口まわりの皮むけ<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure><figure><a class="photo" href="https://bun-hifuka.com/wp/wp-content/uploads/2026/03/IMG_1078-768x1024.jpg" target="_blank" rel="noopener noreferrer" aria-label="ぶん皮膚科・開始前と約2か月の写真を拡大"><img src="https://bun-hifuka.com/wp/wp-content/uploads/2026/03/IMG_1078-768x1024.jpg" alt="ぶん皮膚科・開始前と約2か月の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ぶん皮膚科・開始前と約2か月<br><a href="https://bun-hifuka.com/column/%E3%82%BC%E3%82%AA%E3%82%B9%E3%82%AD%E3%83%B3-%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF2%E3%83%B6%E6%9C%88%E7%B5%8C%E9%81%8E%EF%BC%81%E8%82%8C%E3%81%AE%E5%A4%89%E5%8C%96%E3%82%92%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure></div>
-<ul class="cases"><li><strong>ぽめらさん（note）</strong><p>7週目半ばには皮むけとかゆみが減った一方、9週目には本人の記録でいちばん強く皮がむけた。</p><a href="https://note.com/diet45kg/n/n5bd83c308eca" target="_blank" rel="noopener noreferrer">経過写真・原文（2か月目）<span aria-hidden="true"> ↗</span></a></li><li><strong>野本真由美クリニック銀座・相馬さん</strong><p>約2か月の時点では初期より反応が落ち着き、皮むけも少なくなった。肌の明るさやハリを実感。</p><a href="https://ginza-skinhealthcenter.com/cms/blog/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E7%B5%8C%E9%81%8E%E5%A0%B1%E5%91%8A/" target="_blank" rel="noopener noreferrer">原文（2か月時点の振り返り）<span aria-hidden="true"> ↗</span></a></li><li><strong>しむら皮膚科クリニック・体験モニター</strong><p>約2か月でも口まわりはよくむけ、赤みも残った。本人はくすみが減ったと感じた。</p><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">経過写真・原文（開始前〜3か月）<span aria-hidden="true"> ↗</span></a></li><li><strong>ぶん皮膚科クリニック・看護師Iさん</strong><p>約2か月でも赤みと皮むけは日によってあった。本人は痛み・かゆみはなく、シミやそばかすが目立ちにくくなったと感じた。</p><a href="https://bun-hifuka.com/column/%E3%82%BC%E3%82%AA%E3%82%B9%E3%82%AD%E3%83%B3-%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF2%E3%83%B6%E6%9C%88%E7%B5%8C%E9%81%8E%EF%BC%81%E8%82%8C%E3%81%AE%E5%A4%89%E5%8C%96%E3%82%92%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/" target="_blank" rel="noopener noreferrer">経過写真・原文（2か月目）<span aria-hidden="true"> ↗</span></a></li></ul>
+<p class="stage"><span class="range">43〜63日目</span><span class="calendar"></span><span class="here">今ここ</span></p>
+<h2>皮むけが減る人も、続く人も</h2>
+<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0601-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・約2か月の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0601-1024x391.jpg" alt="しむら皮膚科・約2か月の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・約2か月<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/side-effects-1024x471.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・口まわりの皮むけの写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/side-effects-1024x471.jpg" alt="しむら皮膚科・口まわりの皮むけの肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・口まわりの皮むけ<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure><figure><a class="photo" href="https://bun-hifuka.com/wp/wp-content/uploads/2026/03/IMG_1078-768x1024.jpg" target="_blank" rel="noopener noreferrer" aria-label="ぶん皮膚科・開始前と約2か月の写真を拡大"><img src="https://bun-hifuka.com/wp/wp-content/uploads/2026/03/IMG_1078-768x1024.jpg" alt="ぶん皮膚科・開始前と約2か月の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ぶん皮膚科・開始前と約2か月<br><a href="https://bun-hifuka.com/column/%E3%82%BC%E3%82%AA%E3%82%B9%E3%82%AD%E3%83%B3-%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF2%E3%83%B6%E6%9C%88%E7%B5%8C%E9%81%8E%EF%BC%81%E8%82%8C%E3%81%AE%E5%A4%89%E5%8C%96%E3%82%92%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure></div>
+<details><summary>ほかの体験談</summary><ul><li><a href="https://note.com/diet45kg/n/n5bd83c308eca" target="_blank" rel="noopener noreferrer">ぽめらさん（note）・2か月目 ↗</a></li><li><a href="https://ginza-skinhealthcenter.com/cms/blog/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E7%B5%8C%E9%81%8E%E5%A0%B1%E5%91%8A/" target="_blank" rel="noopener noreferrer">野本真由美クリニック銀座・相馬さん・2か月時点の振り返り ↗</a></li></ul></details>
 </article>
 <article id="day64" data-from="64" data-to="91">
-<p class="dates">64〜91日目</p>
-<h2>肌の変化を比べやすくなるころ</h2>
-<p class="lead">シミ・くすみ・キメの見え方を開始前と比べた記録が増える。皮むけが続く例もあった。</p>
-<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0329-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・開始前の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0329-1024x391.jpg" alt="しむら皮膚科・開始前の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・開始前<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0707-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・約3か月の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0707-1024x391.jpg" alt="しむら皮膚科・約3か月の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・約3か月<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure></div>
-<ul class="cases"><li><strong>しむら皮膚科クリニック・体験モニター</strong><p>約3か月でキメが整い、毛穴やシミが目立ちにくくなったと報告。開始前と3か月後の写真が並ぶ。</p><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">経過写真・原文（開始前〜3か月）<span aria-hidden="true"> ↗</span></a></li><li><strong>ぽめらさん（note）</strong><p>12週目の終わりまで赤みと皮むけがあり、移行期に入ってから皮むけが軽くなった。</p><a href="https://note.com/diet45kg/n/n18d4cdff8a23" target="_blank" rel="noopener noreferrer">原文（3か月目）<span aria-hidden="true"> ↗</span></a></li><li><strong>ぶん皮膚科クリニック・看護師Iさん</strong><p>3か月目も、2か月目と同じように赤みと皮むけが続いたと、4か月目の記事で振り返っている。</p><a href="https://bun-hifuka.com/column/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%92%E5%A7%8B%E3%82%81%E3%81%A64%E3%83%B6%E6%9C%88%E3%81%8C%E7%B5%8C%E9%81%8E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/" target="_blank" rel="noopener noreferrer">経過写真・原文（4か月目）<span aria-hidden="true"> ↗</span></a></li></ul>
+<p class="stage"><span class="range">64〜91日目</span><span class="calendar"></span><span class="here">今ここ</span></p>
+<h2>シミ・キメの変化が見えた例</h2>
+<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0329-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・開始前の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0329-1024x391.jpg" alt="しむら皮膚科・開始前の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・開始前<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure><figure><a class="photo" href="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0707-1024x391.jpg" target="_blank" rel="noopener noreferrer" aria-label="しむら皮膚科・約3か月の写真を拡大"><img src="https://shimuraskinclinic.jp/blog/wp-content/uploads/2021/08/0707-1024x391.jpg" alt="しむら皮膚科・約3か月の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>しむら皮膚科・約3か月<br><a href="https://www.shimuraskinclinic.jp/blog/product/zeo-therapeutic-program01/" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure></div>
+<details><summary>ほかの体験談</summary><ul><li><a href="https://note.com/diet45kg/n/n18d4cdff8a23" target="_blank" rel="noopener noreferrer">ぽめらさん（note）・3か月目 ↗</a></li><li><a href="https://bun-hifuka.com/column/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%92%E5%A7%8B%E3%82%81%E3%81%A64%E3%83%B6%E6%9C%88%E3%81%8C%E7%B5%8C%E9%81%8E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/" target="_blank" rel="noopener noreferrer">ぶん皮膚科クリニック・看護師Iさん・4か月目 ↗</a></li></ul></details>
 </article>
 <article id="day92" data-from="92" data-to="126">
-<p class="dates">92〜126日目</p>
-<h2>維持ケアに移って刺激が軽くなった例</h2>
-<p class="lead">3〜4か月以降は、移行の時期や使う製品によって経過が変わる。</p>
-<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://bun-hifuka.com/wp/wp-content/uploads/2026/04/c87bfd16df1f030ce8048f3d890baec8-586x1024.jpg" target="_blank" rel="noopener noreferrer" aria-label="ぶん皮膚科・約4か月の写真を拡大"><img src="https://bun-hifuka.com/wp/wp-content/uploads/2026/04/c87bfd16df1f030ce8048f3d890baec8-586x1024.jpg" alt="ぶん皮膚科・約4か月の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ぶん皮膚科・約4か月<br><a href="https://bun-hifuka.com/column/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%92%E5%A7%8B%E3%82%81%E3%81%A64%E3%83%B6%E6%9C%88%E3%81%8C%E7%B5%8C%E9%81%8E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure><figure><a class="photo" href="https://rolecy.com/upload/tenant_1/905e96d04952eb709e279981cc732093.jpeg" target="_blank" rel="noopener noreferrer" aria-label="ロレシー・開始前と18週間後の写真を拡大"><img src="https://rolecy.com/upload/tenant_1/905e96d04952eb709e279981cc732093.jpeg" alt="ロレシー・開始前と18週間後の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ロレシー・開始前と18週間後<br><a href="https://rolecy.com/column_detail?actual_object_id=806" target="_blank" rel="noopener noreferrer">掲載元の記事 ↗</a></figcaption></figure></div>
-<ul class="cases"><li><strong>ぽめらさん（note）</strong><p>15週目に皮むけがかなり減り、16週目にはベースメイクがのりやすくなった。頬の赤みは少し残った。</p><a href="https://note.com/diet45kg/n/n4cb0e5b794c8" target="_blank" rel="noopener noreferrer">原文（4か月目）<span aria-hidden="true"> ↗</span></a></li><li><strong>ぶん皮膚科クリニック・看護師Iさん</strong><p>4か月目の維持期は集中ケア中より赤みや皮むけが減った。小鼻などには少し皮むけが残る日も。</p><a href="https://bun-hifuka.com/column/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%92%E5%A7%8B%E3%82%81%E3%81%A64%E3%83%B6%E6%9C%88%E3%81%8C%E7%B5%8C%E9%81%8E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/" target="_blank" rel="noopener noreferrer">経過写真・原文（4か月目）<span aria-hidden="true"> ↗</span></a></li><li><strong>ロレシー美容クリニック・上川さん</strong><p>18週間後の比較写真を掲載。本人は色むらやニキビ跡、毛穴の見え方が改善したと報告。</p><a href="https://rolecy.com/column_detail?actual_object_id=806" target="_blank" rel="noopener noreferrer">経過写真・原文（18週間後）<span aria-hidden="true"> ↗</span></a></li></ul>
+<p class="stage"><span class="range">92〜126日目</span><span class="calendar"></span><span class="here">今ここ</span></p>
+<h2>維持期に皮むけが減った例</h2>
+<div class="gallery" aria-label="経過写真"><figure><a class="photo" href="https://bun-hifuka.com/wp/wp-content/uploads/2026/04/c87bfd16df1f030ce8048f3d890baec8-586x1024.jpg" target="_blank" rel="noopener noreferrer" aria-label="ぶん皮膚科・約4か月の写真を拡大"><img src="https://bun-hifuka.com/wp/wp-content/uploads/2026/04/c87bfd16df1f030ce8048f3d890baec8-586x1024.jpg" alt="ぶん皮膚科・約4か月の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ぶん皮膚科・約4か月<br><a href="https://bun-hifuka.com/column/%E3%82%BB%E3%83%A9%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%92%E5%A7%8B%E3%82%81%E3%81%A64%E3%83%B6%E6%9C%88%E3%81%8C%E7%B5%8C%E9%81%8E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure><figure><a class="photo" href="https://rolecy.com/upload/tenant_1/905e96d04952eb709e279981cc732093.jpeg" target="_blank" rel="noopener noreferrer" aria-label="ロレシー・開始前と18週間後の写真を拡大"><img src="https://rolecy.com/upload/tenant_1/905e96d04952eb709e279981cc732093.jpeg" alt="ロレシー・開始前と18週間後の肌の経過写真" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>ロレシー・開始前と18週間後<br><a href="https://rolecy.com/column_detail?actual_object_id=806" target="_blank" rel="noopener noreferrer">出典 ↗</a></figcaption></figure></div>
+<details><summary>ほかの体験談</summary><ul><li><a href="https://note.com/diet45kg/n/n4cb0e5b794c8" target="_blank" rel="noopener noreferrer">ぽめらさん（note）・4か月目 ↗</a></li></ul></details>
 </article>
-
+</div>
 <footer>
-<p>写真は掲載元の画像にリンクしています。撮影条件は記事によって異なります。日付は開始日から換算した目安です。記事内で「約○か月」と書かれた記録は最も近い時期に置いています。刺激や見た目の変化には個人差があり、皮むけが強いほど効くという基準はありません。</p>
+<p>写真と経過は個人の体験例です。撮影条件や肌の反応には個人差があります。</p>
 <p><a href="https://www.seikomedical.com/zoskin/program/therapeutic-program/" target="_blank" rel="noopener noreferrer">一般的なプログラムの流れ・皮むけのQ&amp;A ↗</a></p>
 </footer>
 </main>
 <script>
 const input = document.querySelector('#start-date');
 const heading = document.querySelector('#today');
-const summary = document.querySelector('#today-summary');
 const jump = document.querySelector('#today-link');
 const periods = [...document.querySelectorAll('article')];
 const format = new Intl.DateTimeFormat('ja-JP', { month: 'numeric', day: 'numeric', timeZone: 'UTC' });
@@ -151,19 +154,19 @@ function updateDates() {
   for (const period of periods) {
     const { from, to } = period.dataset;
     const dates = Number.isFinite(start)
-      ? ' ｜ ' + format.format(start + (Number(from) - 1) * dayMs) + '〜' + format.format(start + (Number(to) - 1) * dayMs)
+      ? format.format(start + (Number(from) - 1) * dayMs) + '〜' + format.format(start + (Number(to) - 1) * dayMs)
       : '';
-    period.querySelector('.dates').textContent = from + '〜' + to + '日目' + dates;
-    const nav = document.querySelector('nav a[href="#' + period.id + '"]');
+    const row = document.querySelector('nav a[href="#' + period.id + '"]');
+    period.querySelector('.calendar').textContent = dates;
+    row.querySelector('.calendar').textContent = dates;
     period.classList.toggle('current', period === current);
-    if (period === current) nav.setAttribute('aria-current', 'location');
-    else nav.removeAttribute('aria-current');
+    if (period === current) row.setAttribute('aria-current', 'location');
+    else row.removeAttribute('aria-current');
   }
-  heading.textContent = day >= 1 ? '今日は' + day + '日目・' + Math.ceil(day / 7) + '週目'
-    : Number.isFinite(start) ? '開始日まであと' + (1 - day) + '日' : '開始日を入れると日付を表示';
-  summary.textContent = current?.querySelector('.lead').textContent || '';
-  jump.href = current ? '#' + current.id : day > 126 ? '#day92' : '#day1';
-  jump.textContent = current ? '今の時期の写真へ ↓' : '経過写真へ ↓';
+  heading.textContent = day >= 1 ? '今日：' + day + '日目'
+    : Number.isFinite(start) ? '開始まであと' + (1 - day) + '日' : '';
+  jump.hidden = !current;
+  if (current) jump.href = '#' + current.id;
   try {
     if (input.value) localStorage.setItem('zoskin-start', input.value);
     else localStorage.removeItem('zoskin-start');
